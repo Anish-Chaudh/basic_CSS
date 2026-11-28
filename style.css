@@ -1,0 +1,21 @@
+/* *{
+    color:green;
+} */
+h1{
+    color:red;
+}
+h2{
+    color:green;
+}
+p{
+    color:rgb(18, 5, 201);
+}
+button{
+    color:brown
+}
+body{
+    background-color:#072e5d;
+}
+.myClass{
+    color:orange;
+}
